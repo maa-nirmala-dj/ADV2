@@ -3,9 +3,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     
-    <!-- ========================================== -->
-    <!-- 1. ADVANCED SEO & GOOGLE SEARCH DISPLAY    -->
-    <!-- ========================================== -->
+    <!-- 1. ADVANCED SEO & GOOGLE SEARCH DISPLAY -->
     <title>Maa Nirmala DJ & Tent House | SECURE HUB | Tola Beltikri, Kaddhar, Katoria, Banka, Bihar (813106)</title>
     <meta name="description" content="Elite Digital Portfolio & Booking Gateway for Maa Nirmala DJ. Premium VIP Tents, Heavy Bass DJ Setups, and Cinematic Lighting in Banka, Bihar.">
     <meta name="author" content="Lalu Kumar">
@@ -14,19 +12,14 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="application-name" content="MNDs Hub">
 
-    <!-- ========================================== -->
-    <!-- 2. FAVICONS (Fixes the Vercel Globe Logo)  -->
-    <!-- ========================================== -->
+    <!-- 2. FAVICONS (Fixes the Vercel Globe Logo) -->
     <link rel="icon" type="image/png" href="https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png">
     <link rel="apple-touch-icon" href="https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png">
     <link rel="shortcut icon" href="https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png">
 
-    <!-- ========================================== -->
-    <!-- 3. OPEN GRAPH (Fixes WhatsApp & FB Links)  -->
-    <!-- ========================================== -->
+    <!-- 3. OPEN GRAPH (Fixes WhatsApp & FB Links) -->
     <meta property="og:title" content="Maa Nirmala DJ & Tent House | SECURE HUB | Tola Beltikri, Kaddhar, Banka (813106)">
     <meta property="og:description" content="Access our Elite Digital Portfolio & Live Tracking Hub. Heavy Bass setups, VIP Tents, and premium event management in Bihar.">
-    <!-- This is the DJ setup image that will show in WhatsApp -->
     <meta property="og:image" content="https://i.postimg.cc/5yRdctZh/1771529133710.jpg"> 
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,14 +27,13 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Maa Nirmala DJ">
 
-    <!-- ========================================== -->
     <!-- 4. TWITTER CARDS (For Telegram/X Previews) -->
-    <!-- ========================================== -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Maa Nirmala DJ & Tent House | SECURE HUB | Banka, Bihar">
     <meta name="twitter:description" content="Elite Digital Portfolio & Secure Booking Gateway.">
     <meta name="twitter:image" content="https://i.postimg.cc/5yRdctZh/1771529133710.jpg">
 
+    <link rel="manifest" href='data:application/manifest+json,{"name":"MND Secure Hub","short_name":"MND App","start_url":".","display":"standalone","background_color":"#050505","theme_color":"#D4AF37","orientation":"portrait","icons":[{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"192x192","type":"image/jpeg"},{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"512x512","type":"image/jpeg"}]}'>
     <link rel="manifest" href='data:application/manifest+json,{"name":"MND Secure Hub","short_name":"MND App","start_url":".","display":"standalone","background_color":"#050505","theme_color":"#D4AF37","orientation":"portrait","icons":[{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"192x192","type":"image/jpeg"},{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"512x512","type":"image/jpeg"}]}'>
     
     <!-- Fonts & Icons (Keep the rest of your original code below this) -->
