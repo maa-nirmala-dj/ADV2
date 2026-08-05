@@ -3,36 +3,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     
-    <!-- 1. ADVANCED SEO & GOOGLE SEARCH DISPLAY -->
+    <!-- STANDARD SEO & ADDRESS -->
     <title>Maa Nirmala DJ & Tent House | SECURE HUB | Tola Beltikri, Kaddhar, Katoria, Banka, Bihar (813106)</title>
     <meta name="description" content="Elite Digital Portfolio & Booking Gateway for Maa Nirmala DJ. Premium VIP Tents, Heavy Bass DJ Setups, and Cinematic Lighting in Banka, Bihar.">
     <meta name="author" content="Lalu Kumar">
+    
+    <!-- MOBILE APP BEHAVIOR -->
     <meta name="theme-color" content="#D4AF37">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="application-name" content="MNDs Hub">
+    
+    <!-- APP MANIFEST -->
+    <link rel="manifest" href='data:application/manifest+json,{"name":"MND Secure Hub","short_name":"MND App","start_url":".","display":"standalone","background_color":"#050505","theme_color":"#D4AF37","orientation":"portrait","icons":[{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"192x192","type":"image/jpeg"},{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"512x512","type":"image/jpeg"}]}'>
 
-    <!-- 2. FAVICONS (Fixes the Vercel Globe Logo) -->
+    <!-- GOOGLE SEARCH ICONS (Fixes Vercel Logo) -->
     <link rel="icon" type="image/png" href="https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png">
     <link rel="apple-touch-icon" href="https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png">
-    <link rel="shortcut icon" href="https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png">
 
-    <!-- 3. OPEN GRAPH (Fixes WhatsApp & FB Links) -->
+    <!-- WHATSAPP & FACEBOOK PREVIEW (Shows DJ Setup Image & Subheading) -->
     <meta property="og:title" content="Maa Nirmala DJ & Tent House | SECURE HUB | Tola Beltikri, Kaddhar, Banka (813106)">
     <meta property="og:description" content="Access our Elite Digital Portfolio & Live Tracking Hub. Heavy Bass setups, VIP Tents, and premium event management in Bihar.">
     <meta property="og:image" content="https://i.postimg.cc/5yRdctZh/1771529133710.jpg"> 
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:url" content="https://maanirmaladj.vercel.app">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Maa Nirmala DJ">
 
-    <!-- 4. TWITTER CARDS (For Telegram/X Previews) -->
+    <!-- TWITTER / TELEGRAM PREVIEW -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Maa Nirmala DJ & Tent House | SECURE HUB | Banka, Bihar">
     <meta name="twitter:description" content="Elite Digital Portfolio & Secure Booking Gateway.">
     <meta name="twitter:image" content="https://i.postimg.cc/5yRdctZh/1771529133710.jpg">
-
     <link rel="manifest" href='data:application/manifest+json,{"name":"MND Secure Hub","short_name":"MND App","start_url":".","display":"standalone","background_color":"#050505","theme_color":"#D4AF37","orientation":"portrait","icons":[{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"192x192","type":"image/jpeg"},{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"512x512","type":"image/jpeg"}]}'>
     <link rel="manifest" href='data:application/manifest+json,{"name":"MND Secure Hub","short_name":"MND App","start_url":".","display":"standalone","background_color":"#050505","theme_color":"#D4AF37","orientation":"portrait","icons":[{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"192x192","type":"image/jpeg"},{"src":"https://i.postimg.cc/76mz1v2j/file-0000000090a471fa84cbecd48a774885.png","sizes":"512x512","type":"image/jpeg"}]}'>
     
